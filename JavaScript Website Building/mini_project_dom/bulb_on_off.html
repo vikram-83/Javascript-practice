@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bulb On/Off</title>
+</head>
+<body>
+
+    <h3>Bulb par click karein:</h3>
+    <img id="bulb" onclick="toggleBulb()" src="https://i.guim.co.uk/img/media/317fa58a80fe180af4ab93911df1a8ec6cf15b8d/0_0_1760_3417/master/1760.jpg?width=445&dpr=1&s=none&crop=none" width="100" style="cursor: pointer;">
+
+    <script>
+        let isOn = false;
+
+        function toggleBulb() {
+            let bulb = document.getElementById("bulb");
+
+            if (isOn == false) {
+                bulb.src = "https://base-prod.rspb-prod.magnolia-platform.com/.imaging/focalpoint/_WIDTH_x_HEIGHT_/dam/jcr:089241a7-7487-4684-8505-0bfdddb636de/1670608297-Species-Wren-Stood-on-thorn-branch.jpg";
+                isOn = true;
+            } else {
+                bulb.src = "https://birdcount.in/wp-content/uploads/2025/02/Mottled-Wood-Owl-by-Fareed-Mohmed.jpg";
+                isOn = false;
+            }
+        }
+    </script>
+
+</body>
+</html>

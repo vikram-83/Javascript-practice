@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+            color: black;
+            transition:0.4s;
+        }
+        .container{
+            text-align:center;
+            padding:50px 20px;
+        }
+        h1{
+            margin-bottom:20px;
+        }
+        p{
+            margin-bottom:30px;
+        }
+        button{
+            padding:10px 20px;
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #555;
+        }
+        .dark{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to container</h1>  
+        <p>learn javascript and beacome a full stack  developer</p>
+
+        <button id="themebtn">Dark mode</button>
+      </div>
+      <script>
+        let thembtn = document.getElementById('themebtn');
+        let savebtn = localStorage.getItem('theme');
+        if(savebtn === "dark"){
+            document.body.classList.add("dark");
+            thembtn.innerText = "Light mode";
+        }
+        thembtn.addEventListener('click', function(){
+            document.body.classList.toggle("dark");
+            if(document.body.classList.contains("dark")){
+                thembtn.innerText = "Light mode";
+                localStorage.setItem('theme', 'dark');
+            }else{
+                thembtn.innerText = "Dark mode";
+                localStorage.setItem('theme', 'light');
+            }
+        });
+        </script>
+
+      
+</body>
+</html>

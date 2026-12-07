@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            margin-top: 200px;
+            background-color: burlywood;
+           
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- <p id="para"> Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum maxime perferendis facere facilis quaerat vero velit, sapiente dignissimos accusamus? Unde recusandae aliquam inventore libero explicabo beatae est aperiam nihil dolorum!</p>
+    <button onclick="show()">click</button>
+    <button onclick="hide()">click</button>
+    <script>
+        function show(){
+            let para = document.getElementById("para");
+            para.style.display = "block";
+            // dikhayga dispay ko 
+
+           
+
+        }
+        function hide(){
+            let para = document.getElementById("para");
+          para.style.display = "none";
+          // paragraf ko chupa dega 
+
+        }
+        
+    </script> -->
+      <p id="myPara">Hello! Yeh ek paragraph hai jise aap ek hi button se hide aur show kar sakte hain.</p>
+    <button id="toggleBtn" onclick="togglePara()">Hide</button>
+
+    <script>
+        function togglePara() {
+            let para = document.getElementById("myPara");
+            let btn = document.getElementById("toggleBtn");
+
+            if (para.style.display === "none") {
+                para.style.display = "block";
+                btn.innerText = "Hide";
+            } else {
+                para.style.display = "none";
+                btn.innerText = "Show";
+            }
+        }
+    </script>
+    
+</body>
+</html> 
+

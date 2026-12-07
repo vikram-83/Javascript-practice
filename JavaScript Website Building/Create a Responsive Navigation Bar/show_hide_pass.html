@@ -1,0 +1,27 @@
+<!-- Create a password input and an eye button. When the user clicks the button, the password should become visible. Click again to hide it. lang="en"> -->
+<head>
+<!DOCTYPE html>
+<html 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>show and hide password</h3>
+    <input type="password" id="password" placeholder="enter the password">
+    <button onclick="showpassword()">show</button>
+    <script>
+        function showpassword(){
+            let password = document.getElementById("password");
+            if(password.type === "password"){
+                password.type = "text";
+
+            }
+            else{
+                password.type = "password";
+            }
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 50px;
+            text-align: center;
+            margin-top: 200px;
+            border: 2px solid red;
+            background-color: bisque;
+            
+           
+        }
+        button{
+            padding: 10px;
+            margin:10px;
+           color: black;
+        }
+    </style>
+</head>
+<body>
+    <h2 id="count" style="font-weight: 800;">0</h2>
+   <button class="increase" style="background-color: rgb(27, 174, 105);" onclick="increament()">Increment +</button>
+   <button class="decrease" style="background-color: red;" onclick="decrement()">Decrement</button>
+   <button class="reset" style="background-color: blue;" onclick="reset()">Reset<button>
+    <script>
+        let count = 0;
+        function increament(){
+            count++;
+
+            document.getElementById("count").innerText = count;
+        }
+        function decrement(){
+            count--;
+            document.getElementById("count").innerText = count;
+        }
+        function reset(){
+            count = 0;
+            document.getElementById("count").innerText = count;
+        }
+    </script>
+    
+</body>
+</html>

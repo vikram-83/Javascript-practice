@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        input, button {
+            padding: 12px;
+            margin: 10px;
+        }
+
+        button {
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #result {
+            color: green;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Age Calculator</h2>
+
+    <input type="date" id="dob">
+
+    <br>
+
+    <button onclick="calculateAge()">Calculate Age</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+
+        function calculateAge() {
+            let dob = document.getElementById("dob").value;
+            let result = document.getElementById("result");
+
+            if(dob === ""){
+                result.innerText = "please select your date of birth";
+                return;
+            }
+            let birthDate = new Date(dob);
+            let today = new Date();
+
+            if(birthDate > today){
+                result.inner = "Date od birth cannot be in the future";
+                return;
+            }
+            let age = today.getFullYear() - birthDate.getFullYear();
+
+            let month = today.getMonth() - birthDate.getMonth();
+
+            if (month < 0 || (month === 0 && today.getDate() < birthDate.getDate())) {
+
+                age--;
+
+            }
+
+            result.innerText = "Your Age is " + age + " Years";
+
+        }
+
+
+            
+
+        
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #e8e8e8;
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Login Form</h2>
+
+    <form id="loginForm">
+
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="message"></p>
+
+</div>
+
+<script>
+
+const loginForm = document.getElementById("loginForm");
+
+loginForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let email = document.getElementById("email").value.trim();
+
+    let password = document.getElementById("password").value;
+
+    let message = document.getElementById("message");
+
+    // Predefined credentials
+
+    let correctEmail = "admin@gmail.com";
+
+    let correctPassword = "123456";
+
+    if (email === "" || password === "") {
+
+        message.innerText = "Please enter email and password!";
+        message.style.color = "red";
+
+    }
+
+    else if (email === correctEmail && password === correctPassword) {
+
+        message.innerText = "Login Successful!";
+        message.style.color = "green";
+
+    }
+
+    else {
+
+        message.innerText = "Invalid Email or Password!";
+        message.style.color = "red";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

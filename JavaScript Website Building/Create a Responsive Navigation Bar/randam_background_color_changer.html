@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Changer</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+            transition: 0.5s;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Random Color Changer</h1>
+
+    <h3 id="colorCode">#FFFFFF</h3>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+
+//        function changeColor() {
+//   const colors = ["#FF5733", "#33FF57", "#3357FF", "#F1C40F", "#9B59B6"];
+//   const randomIndex = Math.floor(Math.random() * colors.length);
+//   const pickedColor = colors[randomIndex];
+
+//   document.body.style.backgroundColor = pickedColor;
+//   document.getElementById("colorCode").innerText = pickedColor;
+// }
+function changeColor() {
+  let letters = "0123456789ABCDEF";
+  let color = "#";
+
+  // Loop 6 baar chalega, har baar 1 random character uthayega
+  for (let i = 0; i < 6; i++) {
+    let randomIndex = Math.floor(Math.random() * 16);
+    color = color + letters[randomIndex];
+  }
+
+  document.body.style.backgroundColor = color;
+  document.getElementById("colorCode").innerText = color;
+}
+
+    </script>
+
+</body>
+</html>

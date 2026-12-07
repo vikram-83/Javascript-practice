@@ -1,0 +1,108 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="pp">hello my name is vikram </h1>
+    <button onclick="changeText()">click button</button>
+    <script>
+        function changeText(){
+            let change = document.getElementById('pp')
+            change.innerText= "hello my name is Aman";
+
+        }
+        
+    </script>
+
+    
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="aa">
+    <!-- <button id="aa" onclick="redfun()">click1</button>
+    <button id="bb" onclick="greenfun()">click1</button>
+    <button id="cc" onclick="bluefun()">click1</button>
+    <button id="dd" onclick="yellowfun()">click1</button> -->
+
+    <button onclick="redfun()">Red</button>
+    <button onclick="greenfun()">Green</button>
+    <button onclick="bluefun()">Blue</button>
+    <button onclick="yellowfun()">Yellow</button>
+
+    <script>
+        // function redfun(){
+        //     let red = document.getElementById('aa');
+        //     red.style.backgroundColor = "red";
+        // }
+        // function greenfun(){
+        //     let red = document.getElementById('bb');
+        //     red.style.backgroundColor = "green";
+        // }
+        // function bluefun(){
+        //     let red = document.getElementById('cc');
+        //     red.style.backgroundColor = "blue";
+        // }
+        // function yellowfun(){
+        //     let red = document.getElementById('dd');
+        //     red.style.backgroundColor = "yellow";
+        // }
+
+
+        function redfun() {
+            document.getElementById('aa').style.backgroundColor = "red";
+        }
+        function greenfun() {
+            document.getElementById('aa').style.backgroundColor = "green";
+        }
+        function bluefun() {
+            document.getElementById('aa').style.backgroundColor = "blue";
+        }
+        function yellowfun() {
+            document.getElementById('aa').style.backgroundColor = "yellow";
+        }
+    </script>
+
+ <!-- <button onclick="nextColor()">Change Color</button> -->
+    <!-- <script>
+        const colors = ["red", "green", "blue", "yellow"];
+        let index = 0;
+
+        function nextColor() {
+            document.body.style.backgroundColor = colors[index];
+            index = (index + 1) % colors.length; // Last color ke baad wapas 0 par aa jayega
+        }
+    </script>
+
+<button onclick="startAuto()">Start</button>
+    <button onclick="stopAuto()">Stop</button>
+     <script>
+        const colors = ["red", "green", "blue", "yellow"];
+        let index = 0;
+        let timer;
+
+        function startAuto() {
+            clearInterval(timer); // Purana timer rokne ke liye
+            timer = setInterval(() => {
+                document.body.style.backgroundColor = colors[index];
+                index = (index + 1) % colors.length;
+            }, 1000); // 1000ms = 1 second
+        }
+
+        function stopAuto() {
+            clearInterval(timer);
+        }
+    </script>
+     -->
+</body>
+</html>
+
+

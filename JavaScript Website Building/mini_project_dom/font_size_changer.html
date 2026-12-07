@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Font Size Changer</title>
+</head>
+<body>
+
+    <p id="myText" style="font-size: 20px;">Hello! Mera font size badhaya aur ghataya ja sakta hai.</p>
+
+    <button onclick="increase()">Increase (+)</button>
+    <button onclick="decrease()">Decrease (-)</button>
+
+    <script>
+        let size = 20;
+
+        function increase() {
+            size = size + 5;
+            document.getElementById("myText").style.fontSize = size + "px";
+        }
+
+        function decrease() {
+            size = size - 5;
+            document.getElementById("myText").style.fontSize = size + "px";
+        }
+    </script>
+
+</body>
+</html>

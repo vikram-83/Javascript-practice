@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input oninput="showtext()" type="text"  id="text" placeholder="enter the text">
+    <h3 id="rr"></h3>
+    <script>
+        function showtext(){
+            let show = document.getElementById("text").value;
+            let row = document.getElementById("rr");
+            row.innerHTML = show;
+
+        }
+        
+
+    </script>
+    
+</body>
+</html>
